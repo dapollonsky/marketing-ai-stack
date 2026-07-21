@@ -1,0 +1,27 @@
+name: NotFair
+slug: notfair
+url: https://github.com/nowork-studio/NotFair
+repo: https://github.com/nowork-studio/NotFair
+workflow: organic
+atom: on-page-seo-audit
+rank: alternate
+tags:
+  type: skill-pack
+  ai_nativeness: ai-native
+  mcp_ready: true
+  automation_depth: automate
+description: >-
+  MIT skill pack and local goal-agent app with 28 SEO, GEO, Google Ads, and Meta Ads SKILL.md
+  workflows plus optional hosted Search Console and ads MCP connections.
+why_it_matters: >-
+  Different operating model from SEO & GEO Claude Skills: performance marketers get Search
+  Console-backed on-page audits plus approval-gated code PRs and linked paid-ads context, rather
+  than a standalone SEO-only rubric.
+closed_alternative: Surfer SEO, Clearscope
+stats:
+  stars: null
+  last_commit: null
+  license: null
+submitted: '2026-07-21'
+last_reviewed: '2026-07-21'
+status: active
