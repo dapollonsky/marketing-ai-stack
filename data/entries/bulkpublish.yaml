@@ -1,0 +1,25 @@
+name: BulkPublish
+slug: bulkpublish
+url: https://app.bulkpublish.com/docs
+repo: https://github.com/azeemkafridi/bulkpublish-api
+workflow: substrate
+atom: mcp-bridge
+rank: alternate
+tags:
+  type: mcp
+  ai_nativeness: ai-enabled
+  mcp_ready: true
+  automation_depth: automate
+description: >-
+  Hosted MCP and API for approval-based multi-channel social publishing from AI agents.
+why_it_matters: >-
+  Different vertical focus from general-purpose MCP bridges: social and growth teams can turn
+  agent-approved content into scheduled, multi-channel publishes through one BulkPublish API.
+closed_alternative: Buffer, Hootsuite, native social platform APIs
+stats:
+  stars: null
+  last_commit: null
+  license: null
+submitted: '2026-09-02'
+last_reviewed: '2026-09-02'
+status: active
